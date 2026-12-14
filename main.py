@@ -19,17 +19,19 @@ Gate: UTF-8 text, 1-200 characters, not only whitespace; task limit
 
 import os
 
-ENTRY = "Dying at 3%, final report: you didn't run out of time today, you spent three hours watching strangers organize fridges again."
+ENTRY = "Dying at 3%, final report: you didn't run out of time today \u2014 you spent three hours watching strangers organize fridges again."
+MAX_CHARS = 200
+MAX_WORDS = 25
 
 
 def main() -> None:
     text = ENTRY.strip()
-    assert 1 <= len(text) <= 200, len(text)
+    assert 1 <= len(text) <= MAX_CHARS, len(text)
     assert text and not text.isspace()
     text.encode("utf-8")
     assert "\n" not in text
     words = text.split()
-    assert 1 <= len(words) <= 25, len(words)
+    assert 1 <= len(words) <= MAX_WORDS, len(words)
     try:
         os.makedirs("/output", exist_ok=True)
         with open("/output/entry.txt", "w", encoding="utf-8") as fh:
