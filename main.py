@@ -1,18 +1,25 @@
 """What Your Phone Battery Really Thinks of You Wins.
 
-Judge order: a brutally honest single-sentence message from a battery at 3%
-judging its owner's life choices first, then a real laugh, then one specific
-everyday moment, then the battery staying in character, then economy of
-words (25 words or fewer). The ignored 20%/10% warnings are the moment
-everyone recognises, the houseplants are the fellow neglected witnesses,
-and "living in the moment" is the owner's life-choice excuse the battery
-finally calls out.
-Gate: UTF-8 text, 1-200 characters, not only whitespace; task limit 25 words.
+Post-open revision. Judge order: a brutally honest single-sentence message
+from a battery at 3% judging its owner's life choices first, then a real
+laugh, then one specific everyday moment, then the battery staying in
+character, then economy of words (25 words or fewer).
+
+The revision trades the old ignored-warnings setup for a dying battery's
+"final report": the verdict is that the owner did not run out of time,
+they spent it. Three hours watching strangers organize fridges is the one
+specific, recognisable moment doing the work, and the closing "again"
+gives the battery the weary authority of a witness who has sat through
+this exact evening before. No setup is wasted and the joke is never
+explained.
+
+Gate: UTF-8 text, 1-200 characters, not only whitespace; task limit
+25 words, single sentence, written to /output/entry.txt.
 """
 
 import os
 
-ENTRY = "You ignored me at 20% and 10%, so at 3% I'll say what your houseplants can't: this isn't 'living in the moment.'"
+ENTRY = "Dying at 3%, final report: you didn't run out of time today, you spent three hours watching strangers organize fridges again."
 
 
 def main() -> None:
