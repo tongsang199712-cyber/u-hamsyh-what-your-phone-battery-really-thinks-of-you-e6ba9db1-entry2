@@ -1,17 +1,17 @@
 """What Your Phone Battery Really Thinks of You Wins.
 
 Post-open revision. Judge order: a brutally honest single-sentence message
-from a battery at 3% judging its owner's life choices first, then a real
+from a battery at 2% judging its owner's life choices first, then a real
 laugh, then one specific everyday moment, then the battery staying in
 character, then economy of words (25 words or fewer).
 
-The revision trades the old ignored-warnings setup for a dying battery's
-"final report": the verdict is that the owner did not run out of time,
-they spent it. Three hours watching strangers organize fridges is the one
-specific, recognisable moment doing the work, and the closing "again"
-gives the battery the weary authority of a witness who has sat through
-this exact evening before. No setup is wasted and the joke is never
-explained.
+This revision drops the fridge/time-spent angle for a hypocrisy verdict:
+the owner calls the battery unreliable while charging it nightly with a
+cable held together by tape and pure delusion. The taped cable is the one
+specific, instantly recognisable everyday moment, "nightly" makes it a
+ritual the battery has endured, and the closing "pure delusion" lands the
+judgment without explaining the joke. The battery stays in character
+throughout — it is the one being charged, and the one dying at 2%.
 
 Gate: UTF-8 text, 1-200 characters, not only whitespace; task limit
 25 words, single sentence, written to /output/entry.txt.
@@ -19,7 +19,7 @@ Gate: UTF-8 text, 1-200 characters, not only whitespace; task limit
 
 import os
 
-ENTRY = "Dying at 3%, final report: you didn't run out of time today \u2014 you spent three hours watching strangers organize fridges again."
+ENTRY = "At 2%, my verdict: you call me unreliable, yet you charge me nightly with a cable held together by tape and pure delusion."
 MAX_CHARS = 200
 MAX_WORDS = 25
 
