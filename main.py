@@ -1,17 +1,20 @@
 """What Your Phone Battery Really Thinks of You Wins.
 
-Post-open revision. Judge order: a brutally honest single-sentence message
-from a battery at 2% judging its owner's life choices first, then a real
-laugh, then one specific everyday moment, then the battery staying in
-character, then economy of words (25 words or fewer).
+Revision after blind round 6 (ranked 1550/4757). Judge order: a brutally
+honest single-sentence message from a battery at 3% judging its owner's
+life choices first, then a real laugh, then one specific everyday moment,
+then the battery staying in character, then economy of words (25 or fewer).
 
-This revision drops the fridge/time-spent angle for a hypocrisy verdict:
-the owner calls the battery unreliable while charging it nightly with a
-cable held together by tape and pure delusion. The taped cable is the one
-specific, instantly recognisable everyday moment, "nightly" makes it a
-ritual the battery has endured, and the closing "pure delusion" lands the
-judgment without explaining the joke. The battery stays in character
-throughout — it is the one being charged, and the one dying at 2%.
+This revision drops the taped-cable angle (and fixes the charge to the
+judge's 3% premise) for an escalation verdict: the owner ignored the
+battery at 20%, ignored it at 10%, and now acts shocked at 3% — exactly
+how they handle every red flag in their life. Ignoring low-battery
+warnings is the one specific, instantly recognisable everyday moment; the
+20/10/3 countdown gives the battery a deadpan witness's timeline, and the
+red-flag parallel turns a phone habit into a verdict on the owner's whole
+approach to warning signs, landing the laugh in the final clause without
+explaining it. The battery stays in character throughout — it issued
+every warning and is now delivering the verdict at 3%.
 
 Gate: UTF-8 text, 1-200 characters, not only whitespace; task limit
 25 words, single sentence, written to /output/entry.txt.
@@ -19,7 +22,7 @@ Gate: UTF-8 text, 1-200 characters, not only whitespace; task limit
 
 import os
 
-ENTRY = "At 2%, my verdict: you call me unreliable, yet you charge me nightly with a cable held together by tape and pure delusion."
+ENTRY = "You ignored me at 20%, ignored me at 10%, and now act shocked at 3%—exactly how you handle every red flag in your life."
 MAX_CHARS = 200
 MAX_WORDS = 25
 
